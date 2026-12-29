@@ -1,0 +1,9 @@
+T 1 [352096918796, 352096918797] in 10^-12
+T 2 [124623425113, 124623425114] in 10^-12
+T 4 [16327856475, 16327856476] in 10^-12
+Rejected nine altered certificates
+box radii 32 and 48 passed at T 1
+box radii 32 and 48 passed at T 2
+box radii 32 and 48 passed at T 4
+four step-kernel normalizations and bulk integral passed
+three 65-digit Barnes combination tests passed
